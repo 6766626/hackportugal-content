@@ -18,6 +18,15 @@ export default {
         {
           "kind": "paragraph",
           "text": "Primeira residência permanente nacional pelo artigo 80.º: Autorização de Residência → Pedido de agendamento - Concessão Autorização Residência Permanente. Reagrupamento: Reagrupamento Familiar → FORA ou EM Território Nacional. Progenitor de menor português residente no país: Art 122 K, cumpridos os requisitos. ERLD é o procedimento distinto de residente de longa duração."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se a doença exigir assistência médica prolongada e o regresso ao país de origem puser a sua saúde em risco, escolha «Autorização de Residência» e depois «Pedido de Agendamento AR com dispensa de visto de residência Art.º 122 G»."
+        },
+        {
+          "kind": "link",
+          "text": "Consultar as condições de agendamento da AIMA para o artigo 122.º, n.º 1, alínea g)",
+          "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g"
         }
       ]
     },
@@ -87,11 +96,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-11-23"
+    },
+    {
+      "title": "AIMA — Formulário de Contacto, artigo 122.º, n.º 1, alínea g)",
+      "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-03"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-11-23",
-  "changeSummary": "Agendar na AIMA online: escolher o canal correto"
+  "recentlyChangedAt": "2026-12-03",
+  "changeSummary": "Foi acrescentada a opção de agendamento por motivo de doença ao abrigo do artigo 122.º, n.º 1, alínea g)."
 }

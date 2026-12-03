@@ -18,6 +18,15 @@ export default {
         {
           "kind": "paragraph",
           "text": "Откройте https://contactenos.aima.gov.pt/contact-form и выберите точную цель. В ноябре появились отдельные маршруты для первоначального ПМЖ по статье 80, воссоединения семьи и родителей португальских детей по статье 122(k). Для каждого действуют собственные условия и вложения. Неподходящая тема не ускоряет рассмотрение."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Если вам требуется длительная медицинская помощь и возвращение в страну происхождения из-за болезни опасно для вашего здоровья, выберите «Autorização de Residência», затем «Pedido de Agendamento AR com dispensa de visto de residência Art.º 122 G»."
+        },
+        {
+          "kind": "link",
+          "text": "Условия записи по статье 122(1)(g) на сайте AIMA",
+          "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g"
         }
       ]
     },
@@ -73,11 +82,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-11-23"
+    },
+    {
+      "title": "AIMA — Formulário de Contacto, artigo 122.º, n.º 1, alínea g)",
+      "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-03"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-11-23",
-  "changeSummary": "Как связаться с AIMA: форма, телефон и e-mail"
+  "recentlyChangedAt": "2026-12-03",
+  "changeSummary": "Добавлена тема формы для записи по медицинским основаниям по статье 122(1)(g)."
 }

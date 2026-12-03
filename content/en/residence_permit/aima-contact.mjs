@@ -18,6 +18,15 @@ export default {
         {
           "kind": "paragraph",
           "text": "Open https://contactenos.aima.gov.pt/contact-form and select the exact purpose. November brought separate routes for first permanent residence under Article 80, family reunification and parents of Portuguese children under Article 122(k). Each has its own conditions and attachments. Choosing an unrelated topic does not speed up processing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If an illness requires long-term medical care and returning to your country of origin would put your health at risk because of that illness, select “Autorização de Residência”, then “Pedido de Agendamento AR com dispensa de visto de residência Art.º 122 G”."
+        },
+        {
+          "kind": "link",
+          "text": "Read AIMA’s booking criteria for Article 122(1)(g)",
+          "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g"
         }
       ]
     },
@@ -73,11 +82,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-11-23"
+    },
+    {
+      "title": "AIMA — Formulário de Contacto, artigo 122.º, n.º 1, alínea g)",
+      "url": "https://aima.gov.pt/pt/noticias/formulario-de-contacto-artigo-122-o-n-o-1-alinea-g",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-03"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-11-23",
-  "changeSummary": "Contact AIMA: form, telephone and email"
+  "recentlyChangedAt": "2026-12-03",
+  "changeSummary": "Added the appointment option for long-term medical care under Article 122(1)(g)."
 }
