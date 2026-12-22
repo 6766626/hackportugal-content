@@ -60,7 +60,7 @@ export default {
           "items": [
             "Prepare a readable copy of your valid permit and evidence of the residence period. AIMA gives examples: previous permits, extratos de carreira contributiva and IRS returns.",
             "Make a chronology of the first residence grant, card validity periods, renewal requests and submission receipts. This helps explain differing dates.",
-            "If a field called “Contagem do Tempo” appears after email verification, follow its current instructions. If you have a certidão de contagem de tempo de residência, include it with your evidence.",
+            "If you see a “Contagem do Tempo” field, follow its instructions. AIMA’s new certificate portal is for citizenship applications. Before paying for a certificate for permanent residence, check with AIMA whether you need it in your case.",
             "The published announcement does not identify a separate certidão as the only accepted proof. Ask AIMA which periods will count if your history is complex."
           ]
         },
@@ -146,6 +146,13 @@ export default {
   ],
   "sources": [
     {
+      "title": "AIMA — Portal da Certidão de Contagem de Tempo",
+      "url": "https://certidao.aima.gov.pt/",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
       "title": "AIMA — Autorização de Residência Permanente, Art. 80.º",
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
       "kind": "official",
@@ -197,6 +204,6 @@ export default {
   ],
   "lastVerified": "2026-11-13",
   "verifyIntervalDays": 30,
-  "recentlyChangedAt": "2026-11-13",
-  "changeSummary": "Checked application channels and status differences; corrected residence calculations, conviction requirements and unsupported processing-time promises."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Clarified the evidence of residence duration for an Article 80 appointment."
 }

@@ -60,7 +60,7 @@ export default {
           "items": [
             "Prepare uma cópia legível do título válido e prova do período de residência. A AIMA dá como exemplos títulos anteriores, extratos de carreira contributiva e declarações de IRS.",
             "Organize uma cronologia da primeira concessão, validade dos títulos, pedidos de renovação e comprovativos de submissão. Ajuda a explicar datas diferentes.",
-            "Se surgir um campo “Contagem do Tempo” após validar o e-mail, siga as instruções atuais. Se tiver uma certidão de contagem de tempo de residência, junte-a aos comprovativos.",
+            "Se aparecer o campo «Contagem do Tempo», siga as instruções apresentadas. O novo portal de certidões da AIMA destina-se a pedidos de nacionalidade. Antes de pagar por uma certidão para residência permanente, confirme com a AIMA se é necessária no seu caso.",
             "O comunicado publicado não identifica uma certidão autónoma como único comprovativo aceite. Num percurso complexo, esclareça junto da AIMA os períodos que serão considerados."
           ]
         },
@@ -146,6 +146,13 @@ export default {
   ],
   "sources": [
     {
+      "title": "AIMA — Portal da Certidão de Contagem de Tempo",
+      "url": "https://certidao.aima.gov.pt/",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
       "title": "AIMA — Autorização de Residência Permanente, Art. 80.º",
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
       "kind": "official",
@@ -197,6 +204,6 @@ export default {
   ],
   "lastVerified": "2026-11-13",
   "verifyIntervalDays": 30,
-  "recentlyChangedAt": "2026-11-13",
-  "changeSummary": "Revistos os canais e as diferenças entre estatutos; corrigidas a contagem, as condições sobre condenações e as promessas de prazos sem confirmação."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Clarificados os comprovativos do tempo de residência para o agendamento pelo artigo 80.º."
 }

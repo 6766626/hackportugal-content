@@ -31,6 +31,21 @@ export default {
       ]
     },
     {
+      "id": "certidao",
+      "title": "Справка о сроке проживания для гражданства",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "Если для вашего дела о получении португальского гражданства нужна certidão de contagem do tempo de residência, подайте запрос онлайн на специальном портале AIMA. Ранее поданные запросы продолжают рассматривать в прежнем порядке."
+        },
+        {
+          "kind": "link",
+          "text": "Запросить справку о сроке проживания в AIMA",
+          "url": "https://certidao.aima.gov.pt/"
+        }
+      ]
+    },
+    {
       "id": "email",
       "title": "Если подходящей опции нет",
       "content": [
@@ -89,11 +104,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-12-03"
+    },
+    {
+      "title": "AIMA — serviço online para pedidos de certidão de contagem do tempo de residência",
+      "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-12-03",
-  "changeSummary": "Добавлена тема формы для записи по медицинским основаниям по статье 122(1)(g)."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Добавлена ссылка на сервис AIMA для запроса справки о сроке проживания для гражданства."
 }

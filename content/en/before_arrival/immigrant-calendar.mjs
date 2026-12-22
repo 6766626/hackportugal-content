@@ -3,7 +3,7 @@ export default {
   id: 'immigrant-calendar',
   categoryId: 'before_arrival',
   title: 'Immigrant calendar — what to do month by month after arrival',
-  tldr: 'A month-by-month checklist for your first 24 months in Portugal. Month 1 (NIF, bank account, rental contract); Month 2 (NISS, registration at the Junta de Freguesia, SNS user number); Months 2–4 (apply to AIMA for a residence permit, pay the AIMA fee, check status via residence-permit online); Months 4–9 (issue of título de residência); Year 1 (IRS return by 30 June, address check, insurance); Year 2 (renew residence permit 60 days before expiry, resubmit address in Finanças).\n\nAfter 5 years — permanent residence permit or citizenship (see separate guide).\n\nEach step links to a detailed guide in the app.',
+  tldr: 'A month-by-month checklist for your first 24 months in Portugal. Month 1 (NIF, bank account, rental contract); Month 2 (NISS, registration at the Junta de Freguesia, SNS user number); Months 2–4 (apply to AIMA for a residence permit, pay the AIMA fee, check status via residence-permit online); Months 4–9 (issue of título de residência); Year 1 (IRS return by 30 June, address check, insurance); Year 2 (renew residence permit 60 days before expiry, resubmit address in Finanças).\n\nAfter five years with a temporary residence permit, check the conditions for permanent residence. Citizenship has separate residence requirements.\n\nEach step links to a detailed guide in the app.',
   tags: ['calendar', 'checklist', 'relocation', 'onboarding'],
   estimatedReadMinutes: 9,
   steps: [
@@ -110,15 +110,14 @@ export default {
     },
     {
       id: 'year-5',
-      title: 'Year 5 — citizenship or permanent residence permit',
+      title: 'After five years with a temporary residence permit',
       content: [
-        { kind: 'paragraph', text: 'NOTE: the 5-year rule no longer applies to new applicants. The new nationality law (Lei Orgânica n.º 1/2026) was published in the Diário da República on 18 May 2026 and entered into force on 19 May 2026. It now requires 7 years of legal residence for nationals of CPLP and EU countries, and 10 years for third-country nationals; the period is counted from the date the first título de residência is issued. Applications filed on or before 18 May 2026 are processed under the previous law (Lei n.º 37/81). A permanent residence permit is available after 5 years of residence; for citizenship, check the new timeframes.' },
+        { kind: 'paragraph', text: 'If you have held a temporary residence permit for at least five years, check the conditions for permanent residence under Article 80, including proof of basic Portuguese. Since 19 May 2026, ordinary naturalisation requires seven years of legal residence for nationals of countries where Portuguese is an official language and for EU citizens, and ten years for other nationals. Applications already pending when the law took effect follow the previous rules.' },
         { kind: 'checklist', items: [
-          '🆔 Naturalisation application (once you reach the new threshold — 7 or 10 years): IRN forms, A2 PT certificate, certidão de residência legal from AIMA, criminal record certificates from all countries of residence >1 year, fee €250. See “Naturalization 2026”',
-          '⚖️ IMPORTANT: the transitional provisions of Lei Orgânica n.º 1/2026 do not clearly state whether time spent in Portugal before the law took effect counts toward the new period — this remains disputed and AIMA/IRN guidance is pending. Consult a lawyer about your specific situation before applying',
-          '🌍 Alternative: permanent residence permit (residencia permanente) — gives almost all the rights of a citizen except voting and passport, without renouncing another citizenship, without the A2 requirement (although A1 is recommended)',
-          '👶 If children were born in Portugal — they may obtain citizenship automatically (see “Citizenship by descent”)'
-        ]}
+          'If you need an AIMA certificate of residence time (certidão de contagem do tempo de residência) for a citizenship application, request it through the dedicated portal. Check with IRN which conditions and documents apply to your application.',
+          'If your child was born in Portugal, see the guide to citizenship by origin for the conditions that apply.'
+        ]},
+        { kind: 'link', text: 'Request a residence-time certificate from AIMA', url: 'https://certidao.aima.gov.pt/' }
       ]
     },
     {
@@ -137,6 +136,9 @@ export default {
     }
   ],
   sources: [
+    { title: 'AIMA — serviço online para pedidos de certidão de contagem do tempo de residência', url: 'https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
+    { title: 'AIMA — Autorização de Residência Permanente (artigo 80.º)', url: 'https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
+    { title: 'Diário da República — Lei Orgânica n.º 1/2026, de 18 de maio', url: 'https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
     { title: 'AIMA — overview of procedures and timeframes (official website)', url: 'https://aima.gov.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
     { title: 'Portal das Finanças — taxpayer obligations', url: 'https://www.portaldasfinancas.gov.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
     { title: 'Segurança Social — How to obtain NISS', url: 'https://www.seg-social.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
@@ -146,5 +148,6 @@ export default {
   ],
   lastVerified: '2026-05-31',
   verifyIntervalDays: 180,
-  changeSummary: 'New guide: immigrant calendar — what to do month by month after arrival in Portugal. Month 1 (NIF, bank, rental), month 2 (NISS, SNS, Chave Móvel Digital), months 2-4 (AIMA), months 4-9 (obtaining the residence permit), year 1 (IRS, insurance), year 2 (residence permit renewal), year 5 (citizenship/permanent residence permit). Linked to all key guides in the app.'
+  recentlyChangedAt: '2026-12-22',
+  changeSummary: 'Clarified the residence periods for permanent residence and citizenship and linked to the AIMA certificate service for citizenship applications.'
 }

@@ -6,7 +6,7 @@ export default {
   tldr: "Since 19 May 2026, the general legal-residence period for naturalisation is 7 years for nationals of Portuguese-official-language countries and the EU, and 10 years for others; stateless applicants have a separate four-year route. The seven-year period does not automatically extend to all EEA countries or Switzerland. Applications before 19 May 2026 use the former wording, including its general five-year period.\n\nThe amended law also requires language, cultural and civic knowledge; A2 alone does not prove the full set of requirements. Check current IRN instructions for the applicable evidence procedure.",
   tags: ['citizenship', 'naturalisation', 'cplp'],
   estimatedReadMinutes: 10,
-  changeSummary: "Nationality regulation: 29 October decision",
+  changeSummary: "Updated AIMA certificate instructions and residence checks for naturalisation from 1 January 2027.",
   variants: [
     {
       "id": "cplp",
@@ -49,7 +49,7 @@ export default {
         },
         {
           "kind": "paragraph",
-          "text": "The amended law requires knowledge of Portuguese language and culture, history and symbols, rights and duties and the political system, a declaration of adherence to the democratic rule of law, and means of subsistence. A2 addresses the language component, not automatically every new requirement. Portuguese-language knowledge is presumed for nationals of Portuguese-official-language countries unless an evident lack of proficiency is found; this is not a blanket cultural-knowledge exemption. Check the applicable Regulation and IRN instructions for evidence requirements; an implementing regulation not found in a search does not mean the statutory requirements are waived."
+          "text": "The amended law requires knowledge of Portuguese language and culture, history and symbols, rights and duties and the political system, a declaration of adherence to the democratic rule of law, and means of subsistence. A2 addresses the language component, not automatically every new requirement. Portuguese-language knowledge is presumed for nationals of Portuguese-official-language countries unless an evident lack of proficiency is found; this is not a blanket cultural-knowledge exemption. Check the applicable Regulation and IRN instructions for evidence requirements."
         },
         {
           "kind": "paragraph",
@@ -89,7 +89,12 @@ export default {
         },
         {
           "kind": "paragraph",
-          "text": "For an exact count, order from AIMA the certificate Certidão de residência legal — it confirms the dates of all residence permits and periods. Ordered online at portal.aima.gov.pt (~€15)."
+          "text": "You can request a Certidão de Contagem de Tempo on AIMA’s portal to check your dates. It lists periods of legal residence on file. The rules applicable to your case determine which periods count towards citizenship. Check whether you need your own copy before paying."
+        },
+        {
+          "kind": "link",
+          "text": "Request a residence history certificate from AIMA",
+          "url": "https://certidao.aima.gov.pt/"
         },
         {
           "kind": "warning",
@@ -109,7 +114,7 @@ export default {
       "content": [
         {
           "kind": "paragraph",
-          "text": "The amended law requires knowledge of Portuguese language and culture, history and symbols, rights and duties and the political system, a declaration of adherence to the democratic rule of law, and means of subsistence. A2 addresses the language component, not automatically every new requirement. Portuguese-language knowledge is presumed for nationals of Portuguese-official-language countries unless an evident lack of proficiency is found; this is not a blanket cultural-knowledge exemption. Check the applicable Regulation and IRN instructions for evidence requirements; an implementing regulation not found in a search does not mean the statutory requirements are waived."
+          "text": "The amended law requires knowledge of Portuguese language and culture, history and symbols, rights and duties and the political system, a declaration of adherence to the democratic rule of law, and means of subsistence. A2 addresses the language component, not automatically every new requirement. Portuguese-language knowledge is presumed for nationals of Portuguese-official-language countries unless an evident lack of proficiency is found; this is not a blanket cultural-knowledge exemption. Check the applicable Regulation and IRN instructions for evidence requirements."
         },
         {
           "kind": "checklist",
@@ -195,11 +200,11 @@ export default {
     },
     {
       "id": "nationality-regulation-october",
-      "title": "Nationality regulation: 29 October decision",
+      "title": "How residence is checked from 1 January 2027",
       "content": [
         {
           "kind": "paragraph",
-          "text": "On 29 October 2026 the government approved a decree-law covering evidence of language, culture and civic knowledge, subsistence, the declaration and biometrics. Publication and commencement were not confirmed in the sources checked on 31 October. Before filing, check the published Regulamento and IRN instructions for your route and transitional rules. CIPLE does not automatically prove every new requirement; do not choose a form solely from an old guide’s form number."
+          "text": "Decree-Law 234/2026 was published on 18 December. From 1 January 2027, Article 27-A of the regulation provides for the Central Registry Office to request proof of legal residence and its duration directly from AIMA when examining a naturalisation application. For cases pending on 19 May 2026, check the transitional rules in Articles 6–10 of the decree-law."
         }
       ]
     }
@@ -208,7 +213,7 @@ export default {
     { label: 'IRN fee', amountEUR: 250 },
     { label: 'CIPLE (for non-CPLP)', amountEUR: 85, note: '2026' },
     { label: 'Sworn translations + apostilles', amountEURMin: 100, amountEURMax: 400 },
-    { label: 'Certidão de residência legal AIMA (optional)', amountEUR: 15 },
+    { label: "AIMA certificate if needed, per page", amountEUR: 24, note: "General fee. Check the amount on the portal’s payment reference." },
     { label: 'Cartão de Cidadão after obtaining citizenship', amountEURMin: 10, amountEURMax: 53, note: 'fee depends on age and validity period; urgent options are more expensive — check the tabela de emolumentos IRN' },
     { label: 'Passaporte Eletrónico Português (normal in Portugal)', amountEUR: 65, note: 'express — €85; urgente/airport — more expensive; fees abroad differ' }
   ],
@@ -244,11 +249,32 @@ export default {
       "lastRetrieved": "2026-04-22"
     },
     {
-      "title": "AIMA — Certidão de residência legal",
-      "url": "https://aima.gov.pt/",
+      "title": "AIMA — Portal da Certidão de Contagem de Tempo",
+      "url": "https://certidao.aima.gov.pt/",
       "kind": "official",
       "language": "pt",
-      "lastRetrieved": "2026-04-22"
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "AIMA — Pedido de certidão de contagem do tempo de residência, 22.12.2026",
+      "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "AIMA — Tabela de taxas, p. 8, Certidões e fotocópias",
+      "url": "https://aima.gov.pt/media/pages/documents/f4adf3850c-1772305205/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf#page=8",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "Decreto-Lei n.º 234/2026, de 18 de dezembro, e artigo 27.º-A do Regulamento da Nacionalidade Portuguesa",
+      "url": "https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf",
+      "kind": "law",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
     },
     {
       "title": "Presidency of the Republic — Promulgation of Decreto AR 48/XVII (Lei da Nacionalidade)",
@@ -338,5 +364,5 @@ export default {
   lastVerified: '2026-09-25',
   verifyIntervalDays: 60
 ,
-  recentlyChangedAt: "2026-10-31"
+  recentlyChangedAt: "2026-12-22"
 }

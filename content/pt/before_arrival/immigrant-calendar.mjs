@@ -3,7 +3,7 @@ export default {
   id: 'immigrant-calendar',
   categoryId: 'before_arrival',
   title: 'Calendário do imigrante — o que fazer mês a mês após a chegada',
-  tldr: 'Checklist por mês para os primeiros 24 meses em Portugal. Mês 1 (NIF, conta bancária, contrato de arrendamento); Mês 2 (NISS, registo na Junta de Freguesia, utente SNS); Meses 2–4 (pedido à AIMA para autorização de residência, pagamento da taxa da AIMA, verificação do estado através de autorização de residência online); Meses 4–9 (emissão do título de residência); Ano 1 (declaração de IRS até 30 de junho, verificação da morada, seguros); Ano 2 (renovação da autorização de residência 60 dias antes do fim da validade, nova comunicação da morada às Finanças).\n\nApós 5 anos — autorização de residência permanente ou cidadania (ver guia separado).\n\nCada passo remete para um guia detalhado na aplicação.',
+  tldr: 'Checklist por mês para os primeiros 24 meses em Portugal. Mês 1 (NIF, conta bancária, contrato de arrendamento); Mês 2 (NISS, registo na Junta de Freguesia, utente SNS); Meses 2–4 (pedido à AIMA para autorização de residência, pagamento da taxa da AIMA, verificação do estado através de autorização de residência online); Meses 4–9 (emissão do título de residência); Ano 1 (declaração de IRS até 30 de junho, verificação da morada, seguros); Ano 2 (renovação da autorização de residência 60 dias antes do fim da validade, nova comunicação da morada às Finanças).\n\nAo completar cinco anos como titular de residência temporária, consulte os requisitos da residência permanente. A nacionalidade tem prazos próprios.\n\nCada passo remete para um guia detalhado na aplicação.',
   tags: ['calendário', 'checklist', 'mudança', 'integração'],
   estimatedReadMinutes: 9,
   steps: [
@@ -110,15 +110,14 @@ export default {
     },
     {
       id: 'year-5',
-      title: 'Ano 5 — cidadania ou autorização de residência permanente',
+      title: 'Ao completar cinco anos de residência temporária',
       content: [
-        { kind: 'paragraph', text: 'ATENÇÃO: a regra dos 5 anos já não se aplica a novos requerentes. A nova lei da nacionalidade (Lei Orgânica n.º 1/2026) foi publicada no Diário da República em 18 de maio de 2026 e entrou em vigor em 19 de maio de 2026. Passa a exigir 7 anos de residência legal para nacionais de países da CPLP e da UE, e 10 anos para nacionais de países terceiros; o prazo conta-se a partir da data de emissão do primeiro título de residência. Os pedidos apresentados até 18 de maio de 2026, inclusive, são tramitados ao abrigo da lei anterior (Lei n.º 37/81). A autorização de residência permanente está disponível após 5 anos de residência; para a cidadania, verifique os novos prazos.' },
+        { kind: 'paragraph', text: 'Se é titular de autorização de residência temporária há pelo menos cinco anos, consulte os requisitos da residência permanente ao abrigo do artigo 80.º, incluindo a prova de conhecimentos de português básico. Desde 19 de maio de 2026, a naturalização pelo regime geral exige sete anos de residência legal para nacionais de países de língua oficial portuguesa ou de Estados-Membros da UE, e dez anos para nacionais de outros países. Os processos que já estavam pendentes à entrada em vigor da lei seguem a redação anterior.' },
         { kind: 'checklist', items: [
-          '🆔 Pedido de naturalização (quando atingir o novo prazo — 7 ou 10 anos): formulários IRN, certificado A2 PT, certidão de residência legal da AIMA, certificados de registo criminal de todos os países de residência >1 ano, taxa de 250 €. Ver «Naturalização 2026»',
-          '⚖️ IMPORTANTE: as disposições transitórias da Lei Orgânica n.º 1/2026 não esclarecem de forma inequívoca se o tempo de residência anterior à entrada em vigor da lei conta para o novo prazo — a questão é controversa e aguardam-se esclarecimentos da AIMA/IRN. Antes de submeter, consulte um advogado sobre a sua situação concreta',
-          '🌍 Alternativa: autorização de residência permanente (residência permanente) — dá quase todos os direitos de cidadão, exceto voto e passaporte, sem renunciar a outra nacionalidade, sem requisito A2 (embora A1 seja recomendado)',
-          '👶 Se nasceram filhos em Portugal — podem obter cidadania automaticamente (ver «Cidadania por descendência»)'
-        ]}
+          'Se precisar de uma certidão de contagem do tempo de residência para instruir um processo de nacionalidade, peça-a no portal da AIMA dedicado a este serviço. Consulte no IRN os requisitos e documentos aplicáveis ao seu caso.',
+          'Se tem um filho nascido em Portugal, consulte o guia sobre nacionalidade de origem para conhecer os requisitos aplicáveis.'
+        ]},
+        { kind: 'link', text: 'Pedir a certidão de contagem do tempo de residência na AIMA', url: 'https://certidao.aima.gov.pt/' }
       ]
     },
     {
@@ -137,6 +136,9 @@ export default {
     }
   ],
   sources: [
+    { title: 'AIMA — serviço online para pedidos de certidão de contagem do tempo de residência', url: 'https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
+    { title: 'AIMA — Autorização de Residência Permanente (artigo 80.º)', url: 'https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
+    { title: 'Diário da República — Lei Orgânica n.º 1/2026, de 18 de maio', url: 'https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996', kind: 'official', language: 'pt', lastRetrieved: '2026-12-22' },
     { title: 'AIMA — visão geral dos procedimentos e prazos (site oficial)', url: 'https://aima.gov.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
     { title: 'Portal das Finanças — obrigações do contribuinte', url: 'https://www.portaldasfinancas.gov.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
     { title: 'Segurança Social — Como obter NISS', url: 'https://www.seg-social.pt/', kind: 'official', language: 'pt', lastRetrieved: '2026-05-17' },
@@ -146,5 +148,6 @@ export default {
   ],
   lastVerified: '2026-05-31',
   verifyIntervalDays: 180,
-  changeSummary: 'Novo guia: calendário do imigrante — o que fazer mês a mês após a chegada a Portugal. Mês 1 (NIF, banco, arrendamento), mês 2 (NISS, SNS, Chave Móvel Digital), meses 2-4 (AIMA), meses 4-9 (obtenção da autorização de residência), ano 1 (IRS, seguros), ano 2 (renovação da autorização de residência), ano 5 (cidadania/autorização de residência permanente). Ligado a todos os guias principais na aplicação.'
+  recentlyChangedAt: '2026-12-22',
+  changeSummary: 'Foram esclarecidos os prazos da residência permanente e da nacionalidade e acrescentado o acesso à certidão para processos de nacionalidade.'
 }

@@ -61,7 +61,7 @@ export default {
           "items": [
             "Подготовьте читаемую копию действующего ВНЖ и доказательства периода проживания. AIMA приводит примеры: предыдущие карты, extratos de carreira contributiva и декларации IRS.",
             "Составьте хронологию: предоставление первого ВНЖ, сроки карт, запросы продления и подтверждения их подачи. Это помогает объяснить расхождения дат.",
-            "Если в форме после подтверждения e-mail есть поле «Contagem do Tempo», следуйте его актуальной подсказке. При наличии certidão de contagem de tempo de residência приложите её к подтверждениям.",
+            "Если увидите поле «Contagem do Tempo», прочитайте подсказку к нему. Новый портал справок AIMA предназначен для дел о гражданстве. Прежде чем оплачивать справку для ПМЖ, уточните у AIMA, нужна ли она именно в вашем случае.",
             "В опубликованном объявлении отдельная certidão не названа единственным допустимым доказательством. При сложной истории уточните у AIMA, какие периоды будут засчитаны."
           ]
         },
@@ -147,6 +147,13 @@ export default {
   ],
   "sources": [
     {
+      "title": "AIMA — Portal da Certidão de Contagem de Tempo",
+      "url": "https://certidao.aima.gov.pt/",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
       "title": "AIMA — Autorização de Residência Permanente, Art. 80.º",
       "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
       "kind": "official",
@@ -198,6 +205,6 @@ export default {
   ],
   "lastVerified": "2026-11-13",
   "verifyIntervalDays": 30,
-  "recentlyChangedAt": "2026-11-13",
-  "changeSummary": "Проверены каналы подачи и различия статусов; исправлены подсчёт срока, требования к судимостям и неподтверждённые обещания сроков."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Уточнено, какие подтверждения срока проживания подходят для записи по статье 80."
 }

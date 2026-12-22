@@ -6,7 +6,7 @@ export default {
   tldr: "Desde 19.05.2026, o prazo geral de residência legal para naturalização é de 7 anos para nacionais de países de língua oficial portuguesa e da UE, e de 10 anos para os restantes; para apátridas existe uma via própria de 4 anos. Os sete anos não se estendem automaticamente a todos os países do EEE ou à Suíça. Os pedidos anteriores a 19.05.2026 seguem a redação anterior, incluindo o prazo geral de 5 anos.\n\nA nova redação exige também conhecimentos linguísticos, culturais e cívicos; o A2, por si só, não comprova todos os requisitos. Consulte as instruções atuais do IRN sobre os meios de prova.",
   tags: ['cidadania', 'naturalização', 'cplp'],
   estimatedReadMinutes: 10,
-  changeSummary: "Regulamento da nacionalidade: decisão de 29 de outubro",
+  changeSummary: "Atualizados o pedido da certidão da AIMA e as regras de instrução da naturalização a partir de 1 de janeiro de 2027.",
   variants: [
     {
       "id": "cplp",
@@ -49,7 +49,7 @@ export default {
         },
         {
           "kind": "paragraph",
-          "text": "A nova redação exige conhecimentos da língua e cultura, história e símbolos portugueses, direitos e deveres e organização política, declaração de adesão ao Estado de direito democrático e capacidade de subsistência. O nível A2 comprova a componente linguística, não automaticamente todos os novos requisitos. Para nacionais de países de língua oficial portuguesa presume-se o conhecimento da língua, salvo falta de domínio manifesta; não existe uma dispensa geral dos conhecimentos culturais. Confirme os meios de prova no Regulamento e nas instruções do IRN aplicáveis; não encontrar regulamentação numa pesquisa não significa dispensa dos requisitos legais."
+          "text": "A nova redação exige conhecimentos da língua e cultura, história e símbolos portugueses, direitos e deveres e organização política, declaração de adesão ao Estado de direito democrático e capacidade de subsistência. O nível A2 comprova a componente linguística, não automaticamente todos os novos requisitos. Para nacionais de países de língua oficial portuguesa presume-se o conhecimento da língua, salvo falta de domínio manifesta; não existe uma dispensa geral dos conhecimentos culturais. Confirme os meios de prova no Regulamento e nas instruções do IRN aplicáveis."
         },
         {
           "kind": "paragraph",
@@ -89,7 +89,12 @@ export default {
         },
         {
           "kind": "paragraph",
-          "text": "Para uma contagem exacta, peça à AIMA a certidão Certidão de residência legal — confirma as datas de todas as autorizações de residência e períodos. É pedida online em portal.aima.gov.pt (~15 €)."
+          "text": "Para conferir as datas, pode pedir a Certidão de Contagem de Tempo no portal da AIMA. A certidão indica os períodos de residência legal registados. Os períodos que contam para a nacionalidade dependem das regras aplicáveis ao seu processo. Antes de pagar, confirme se precisa de uma cópia."
+        },
+        {
+          "kind": "link",
+          "text": "Pedir a Certidão de Contagem de Tempo à AIMA",
+          "url": "https://certidao.aima.gov.pt/"
         },
         {
           "kind": "warning",
@@ -109,7 +114,7 @@ export default {
       "content": [
         {
           "kind": "paragraph",
-          "text": "A nova redação exige conhecimentos da língua e cultura, história e símbolos portugueses, direitos e deveres e organização política, declaração de adesão ao Estado de direito democrático e capacidade de subsistência. O nível A2 comprova a componente linguística, não automaticamente todos os novos requisitos. Para nacionais de países de língua oficial portuguesa presume-se o conhecimento da língua, salvo falta de domínio manifesta; não existe uma dispensa geral dos conhecimentos culturais. Confirme os meios de prova no Regulamento e nas instruções do IRN aplicáveis; não encontrar regulamentação numa pesquisa não significa dispensa dos requisitos legais."
+          "text": "A nova redação exige conhecimentos da língua e cultura, história e símbolos portugueses, direitos e deveres e organização política, declaração de adesão ao Estado de direito democrático e capacidade de subsistência. O nível A2 comprova a componente linguística, não automaticamente todos os novos requisitos. Para nacionais de países de língua oficial portuguesa presume-se o conhecimento da língua, salvo falta de domínio manifesta; não existe uma dispensa geral dos conhecimentos culturais. Confirme os meios de prova no Regulamento e nas instruções do IRN aplicáveis."
         },
         {
           "kind": "checklist",
@@ -195,11 +200,11 @@ export default {
     },
     {
       "id": "nationality-regulation-october",
-      "title": "Regulamento da nacionalidade: decisão de 29 de outubro",
+      "title": "Verificação do tempo de residência a partir de 1 de janeiro de 2027",
       "content": [
         {
           "kind": "paragraph",
-          "text": "Em 29.10.2026, o Governo aprovou um decreto-lei sobre provas de língua, cultura e conhecimentos cívicos, subsistência, declaração e biometria. A publicação e a entrada em vigor não foram confirmadas nas fontes consultadas em 31 de outubro. Antes de apresentar o pedido, consulte o Regulamento publicado e as instruções do IRN para o seu fundamento e regime transitório. O CIPLE não comprova automaticamente todos os novos requisitos; não escolha um formulário apenas pelo número indicado num guia antigo."
+          "text": "O Decreto-Lei n.º 234/2026 foi publicado a 18 de dezembro. A partir de 1 de janeiro de 2027, o artigo 27.º-A do Regulamento prevê que a Conservatória dos Registos Centrais peça diretamente à AIMA prova da residência legal e da sua duração durante a instrução do pedido de naturalização. Para processos pendentes em 19 de maio de 2026, consulte as normas transitórias dos artigos 6.º a 10.º do decreto-lei."
         }
       ]
     }
@@ -208,7 +213,7 @@ export default {
     { label: 'Taxa IRN', amountEUR: 250 },
     { label: 'CIPLE (para não-CPLP)', amountEUR: 85, note: '2026' },
     { label: 'Traduções certificadas + apostilas', amountEURMin: 100, amountEURMax: 400 },
-    { label: 'Certidão de residência legal AIMA (opcional)', amountEUR: 15 },
+    { label: "Certidão da AIMA, se necessária, por página", amountEUR: 24, note: "Tarifa geral. Confirme o valor na referência de pagamento do portal." },
     { label: 'Cartão de Cidadão após obtenção da nacionalidade', amountEURMin: 10, amountEURMax: 53, note: 'taxa depende da idade e do prazo de validade; regimes urgentes são mais caros — confirme a tabela de emolumentos IRN' },
     { label: 'Passaporte Eletrónico Português (normal em Portugal)', amountEUR: 65, note: 'express — 85 €; urgente/aeroporto — mais caro; no estrangeiro as taxas diferem' }
   ],
@@ -244,11 +249,32 @@ export default {
       "lastRetrieved": "2026-04-22"
     },
     {
-      "title": "AIMA — Certidão de residência legal",
-      "url": "https://aima.gov.pt/",
+      "title": "AIMA — Portal da Certidão de Contagem de Tempo",
+      "url": "https://certidao.aima.gov.pt/",
       "kind": "official",
       "language": "pt",
-      "lastRetrieved": "2026-04-22"
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "AIMA — Pedido de certidão de contagem do tempo de residência, 22.12.2026",
+      "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "AIMA — Tabela de taxas, p. 8, Certidões e fotocópias",
+      "url": "https://aima.gov.pt/media/pages/documents/f4adf3850c-1772305205/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf#page=8",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
+    },
+    {
+      "title": "Decreto-Lei n.º 234/2026, de 18 de dezembro, e artigo 27.º-A do Regulamento da Nacionalidade Portuguesa",
+      "url": "https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf",
+      "kind": "law",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
     },
     {
       "title": "Presidência da República — Promulgação Decreto AR 48/XVII (Lei da Nacionalidade)",
@@ -338,5 +364,5 @@ export default {
   lastVerified: '2026-09-25',
   verifyIntervalDays: 60
 ,
-  recentlyChangedAt: "2026-10-31"
+  recentlyChangedAt: "2026-12-22"
 }

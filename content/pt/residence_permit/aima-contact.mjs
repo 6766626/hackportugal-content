@@ -31,6 +31,21 @@ export default {
       ]
     },
     {
+      "id": "certidao",
+      "title": "Certidão de contagem do tempo de residência para nacionalidade",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "Se precisar de uma certidão de contagem do tempo de residência para instruir um processo de aquisição da nacionalidade portuguesa, apresente o pedido exclusivamente online no portal da AIMA dedicado a este serviço. Os pedidos anteriores continuam a ser tratados pelos procedimentos aplicáveis."
+        },
+        {
+          "kind": "link",
+          "text": "Pedir a certidão de contagem do tempo de residência na AIMA",
+          "url": "https://certidao.aima.gov.pt/"
+        }
+      ]
+    },
+    {
       "id": "email",
       "title": "Se não existir opção adequada",
       "content": [
@@ -89,11 +104,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-12-03"
+    },
+    {
+      "title": "AIMA — serviço online para pedidos de certidão de contagem do tempo de residência",
+      "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-12-03",
-  "changeSummary": "Foi acrescentada a opção de agendamento por motivo de doença ao abrigo do artigo 122.º, n.º 1, alínea g)."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Foi acrescentado o acesso ao serviço da AIMA para pedir a certidão de contagem do tempo de residência para nacionalidade."
 }

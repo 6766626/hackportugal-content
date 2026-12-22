@@ -31,6 +31,21 @@ export default {
       ]
     },
     {
+      "id": "certidao",
+      "title": "Residence-time certificate for a citizenship application",
+      "content": [
+        {
+          "kind": "paragraph",
+          "text": "If you need a certificate of residence time (certidão de contagem do tempo de residência) for an application to acquire Portuguese citizenship, submit the request online through the dedicated AIMA portal. AIMA continues to process earlier requests under the applicable procedures."
+        },
+        {
+          "kind": "link",
+          "text": "Request a residence-time certificate from AIMA",
+          "url": "https://certidao.aima.gov.pt/"
+        }
+      ]
+    },
+    {
       "id": "email",
       "title": "If no suitable option is available",
       "content": [
@@ -89,11 +104,18 @@ export default {
       "kind": "official",
       "language": "pt",
       "lastRetrieved": "2026-12-03"
+    },
+    {
+      "title": "AIMA — serviço online para pedidos de certidão de contagem do tempo de residência",
+      "url": "https://aima.gov.pt/pt/noticias/aima-disponibiliza-novo-servico-exclusivamente-online-para-pedidos-de-certidao-de-contagem-do-tempo-de-residencia",
+      "kind": "official",
+      "language": "pt",
+      "lastRetrieved": "2026-12-22"
     }
   ],
   "lastVerified": "2026-11-23",
   "verifyIntervalDays": 90,
   "premium": true,
-  "recentlyChangedAt": "2026-12-03",
-  "changeSummary": "Added the appointment option for long-term medical care under Article 122(1)(g)."
+  "recentlyChangedAt": "2026-12-22",
+  "changeSummary": "Added the AIMA online service for requesting a certificate of residence time for a citizenship application."
 }
