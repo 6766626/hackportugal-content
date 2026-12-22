@@ -5,6 +5,7 @@ export default {
   "title": "How to get an AIMA certificate of legal residence periods",
   "tldr": "The Certidão de Contagem de Tempo lists the periods of legal residence in Portugal that AIMA has on record. You can request a PDF online for yourself or a child under 18 when preparing a Portuguese citizenship application.",
   "premium": true,
+  "pinned": true,
   "tags": [
     "AIMA",
     "Certidão de Contagem de Tempo de Residência Legal",

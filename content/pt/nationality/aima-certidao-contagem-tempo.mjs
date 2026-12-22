@@ -5,6 +5,7 @@ export default {
   "title": "Como pedir a certidão de contagem do tempo de residência legal à AIMA",
   "tldr": "A Certidão de Contagem de Tempo indica os períodos de residência legal em Portugal registados na AIMA. Pode pedi-la online para si ou para um filho menor, para efeitos de nacionalidade, e descarregá-la em PDF.",
   "premium": true,
+  "pinned": true,
   "tags": [
     "AIMA",
     "Certidão de Contagem de Tempo de Residência Legal",
